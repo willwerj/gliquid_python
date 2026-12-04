@@ -106,4 +106,4 @@ running the tests. Release history is in [CHANGELOG.md](https://github.com/willw
 
 This project is made possible by funding from the U.S. Department of Energy (DOE) Office of
 Science, Basic Energy Sciences Award No. DE-SC0021130 and the National Science Foundation (NSF)
-Award No. OAC-2209423.
+[Award No. OAC-2209423](https://www.nsf.gov/awardsearch/show-award/?AWD_ID=2209423).
